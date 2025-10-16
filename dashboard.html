@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Speeding Fine Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🚦 Speeding Fine Issuer</h1>
+    <form id="fineForm">
+      <label for="number_plate">Vehicle Number Plate:</label>
+      <input type="text" id="number_plate" name="number_plate" required>
+      <label for="speed">Speed (km/h):</label>
+      <input type="number" id="speed" name="speed" required>
+      <button type="submit">Issue Fine</button>
+    </form>
+    <p id="message"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
